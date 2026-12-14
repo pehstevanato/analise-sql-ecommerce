@@ -172,7 +172,7 @@ Se um teste falhar, os números do README deixam de ser confiáveis. O teste de 
 Precisa de Python 3.11 ou mais recente.
 
 ```bash
-git clone https://github.com/pehppo/analise-sql-ecommerce.git
+git clone https://github.com/pehstevanato/analise-sql-ecommerce.git
 cd analise-sql-ecommerce
 python -m venv .venv
 .venv\Scripts\activate          # Windows (no Linux/macOS: source .venv/bin/activate)
